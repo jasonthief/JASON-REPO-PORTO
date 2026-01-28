@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+     <div class="hero-header">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-j"></i>
+                    <div class="logo-text">JAS</div>
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                    <span></span>
+                    <span></span>
+                    <span></span> 
+                 </div>
+                 <ul class="navlinks">
+                    <li><a href="">Home</a></li>
+                    <li><a href="#">Resume</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Photo</a></li>
+                 </ul>
+                </nav>
+            </header>
+            <div class="container">
+                <div class="hero-pic">
+                    <img src="img/WhatsApp Image 2026-01-26 at 18.50.48.jpeg" alt="profile pic">
+                </div>
+                <div class="hero-text">
+                    <h5>Hi I'm <span class="input">Student</span></h5>
+                    <h1>Jason Gerald Arifin</h1>
+                    <p>HAI, Nama saya Jason Gerald Arifin, Saya sekolah di SMK LETRIS
+                        INDONESIA 2 PAMULANG, saya lahir di Lebak pada tanggal
+                        29 Januari 2010,dan sekarang saya berumur 15 tahun saya 
+                        mempunyai 2 adik laki laki yang umurnya lumayan jauh dari saya,
+                         Hobi saya bermain basket, dan saya sangat suka bermain basket
+                         karena menurut saya basket itu sangat seru sekalii dan terkadang
+                         juga sangat suka bermain game
+                    </p>
+                    <div class="btn-group">
+                        <a href="mailto:geraldjason2901@gmail.com" class="btn active">Contact</a>
+                    </div>
+
+                    <div class="social">
+                        <a href="https://www.instagram.com/jassoooooooonnn?igsh=OWExaXkybnlqaTZ0&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@_apapapapapapapa?_r=1&_t=ZS-93KZ2OYSdDJ"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://discord.com/jasonnnnn/1048578352564408370"><i class="fa-brands fa-discord"></i></a>
+                        <a href="https://open.spotify.com/user/312hbnp22lqfl2hypb4v4qu3nydm?si=e22d9f9b43c6464e"><i class="fa-brands fa-spotify"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.0/typed.min.js"></script>
+     <script> 
+        var togglebtn=document.querySelector(".togglebtn");
+        var nav=document.querySelector(".navlinks");
+        var links=document.querySelector(".navlinks li");
+
+        togglebtn.addEventListener("click",function(){
+            this.classList.toggle("click");
+            nav.classList.toggle("open");
+        })
+
+        var typed=new Typed(".input", {
+            strings:["Student","Web Developer"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true
+        })
+     </script>
+</body>
+</html>
